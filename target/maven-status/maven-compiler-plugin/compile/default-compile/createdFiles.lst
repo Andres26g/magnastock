@@ -1,0 +1,5 @@
+com\magnastock\magnastock\Main.class
+com\magnastock\magnastock\Magnastock.class
+com\magnastock\magnastock\StandardServiceRegistry.class
+com\magnastock\magnastock\Usuario.class
+com\magnastock\magnastock\HibernateUtil.class
